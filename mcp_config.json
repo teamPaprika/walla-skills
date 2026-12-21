@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "walla": {
+      "serverUrl": "https://app.walla.my/api/mcp"
+    }
+  }
+}
