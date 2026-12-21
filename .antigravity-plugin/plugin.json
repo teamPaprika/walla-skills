@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "walla",
+  "displayName": "Walla",
+  "version": "1.0.2",
+  "description": "Create, edit, publish, and analyze Walla forms, masked responses, custom fields, and webhook automations through Walla MCP.",
+  "logo": "assets/walla-mark.png",
+  "suggestedPrompts": [
+    "Create a customer feedback form in Walla and prepare it for review.",
+    "Summarize the latest responses to my Walla form.",
+    "Add conditional logic to an existing Walla form."
+  ],
+  "author": {
+    "name": "Paprika Data Lab, Inc.",
+    "email": "cs@walla.my",
+    "url": "https://walla.my/"
+  },
+  "homepage": "https://docs.walla.my/",
+  "repository": "https://github.com/teamPaprika/walla-skills",
+  "license": "MIT",
+  "keywords": [
+    "walla",
+    "forms",
+    "surveys",
+    "responses",
+    "automations",
+    "mcp"
+  ]
+}
